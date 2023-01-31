@@ -23,6 +23,8 @@ This Wiki needs the following sections:
    - Installation Instructions - [Download and Install HandBrake](https://handbrake.fr/docs/en/latest/get-handbrake/download-and-install.html)
    - Tips - [CLI Options](https://handbrake.fr/docs/en/latest/cli/cli-options.html)
 
+   - FOR WINDOWS USERS -  [Install WSL and Ubuntu for BASH](https://learn.microsoft.com/en-us/windows/wsl/install)
+
 ### Usage Information
 
 ### Examples
