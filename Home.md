@@ -18,7 +18,8 @@ This Wiki needs the following sections:
   - chmod u+rx encode2m4v.sh
   - ./encode2m4v.sh
 
-### Installation Requirements - [HandBrakeCLI]<https://trac.handbrake.fr/wiki/CLIGuide>
+### Installation Requirements 
+   - [HandBrakeCLI](https://trac.handbrake.fr/wiki/CLIGuide)
 
 ### Usage Information
 
