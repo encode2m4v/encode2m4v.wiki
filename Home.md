@@ -19,7 +19,9 @@ This Wiki needs the following sections:
   - ./encode2m4v.sh
 
 ### Installation Requirements 
-   - [HandBrakeCLI](https://trac.handbrake.fr/wiki/CLIGuide)
+   - Download - [HandBrakeCLI](https://handbrake.fr/downloads2.php)
+   - Installation Instructions - [Download and Install HandBrake](https://handbrake.fr/docs/en/latest/get-handbrake/download-and-install.html)
+   - Tips - [CLI Options](https://handbrake.fr/docs/en/latest/cli/cli-options.html)
 
 ### Usage Information
 
